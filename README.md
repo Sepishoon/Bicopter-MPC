@@ -75,7 +75,7 @@ All four projects share the same plant: a **tilt-rotor bicopter** with 12 states
     └── Codes/
         ├── bicopterEOM.m
         ├── linearize_bicopter_fast.m
-        ├── MPC_MiniProject4_final.m          # Main robust MPC simulation
+        ├── MPC_MiniProject4_final.m          # MASTER RUNNER — runs all tasks (toggle flags at top)
         ├── PTMPC_CL_CombinedFG_Final.m       # Parameterized tube MPC (combined Fcl, Gcl)
         ├── PTMPC_ROA_CombinedFG.m            # PTMPC ROA analysis
         ├── RMPC_NominalCost_Final.m          # RMPC with nominal cost
@@ -170,10 +170,10 @@ run('2) GPC and DMC/Codes/MPC_MiniProject2_final.m')
 % Mini Project 3 — All five methods, all horizons
 run('3) SLMPC, MPC-NLPT, and NMPC/Codes/MPC_MiniProject3_final.m')
 
-% Mini Project 4 — Robust MPC (RMPC-NC, RMPC-WC, PTMPC, ROA analysis)
+% Mini Project 4 — All tasks run from the master file
+% Toggle RUN_TASK_11_12 / RUN_TASK_13 / RUN_TASK_21 / RUN_TASK_22 / RUN_TASK_3
+% at the top of the script to enable/disable individual parts
 run('4) Robust MPC/Codes/MPC_MiniProject4_final.m')
-run('4) Robust MPC/Codes/RMPC_ROA_Analysis_Bicopter.m')
-run('4) Robust MPC/Codes/PTMPC_ROA_CombinedFG.m')
 ```
 
 ---
